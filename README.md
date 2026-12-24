@@ -1,27 +1,37 @@
 # Fake News Detection Using Linguistic Features and Transformer-Based Models
 
 ## Project Overview
-This project focuses on detecting fake news using machine learning, deep learning, and transformer-based models.
+
+This project develops and evaluates machine learning, deep learning, and transformer-based approaches for automatic fake news detection.
+
+The main objective is to classify news articles as Real or Fake using textual and linguistic information.
 
 ## Dataset
-WELFake Dataset was used for binary classification:
+
+The project uses the WELFake Dataset.
+
 - Real News (0)
 - Fake News (1)
-
-Final cleaned dataset: 63,676 records.
+- Original dataset: 72,134 records
+- Cleaned dataset: 63,676 records
+- Training set: 44,573 records
+- Validation set: 9,551 records
+- Test set: 9,552 records
 
 ## Models
-Six models were developed and evaluated:
-1. Logistic Regression
-2. Linear Support Vector Machine (SVM)
-3. XGBoost
+
+Six classification models were implemented:
+
+1. TF-IDF + Logistic Regression
+2. TF-IDF + Linear SVM
+3. Linguistic Features + XGBoost
 4. BiLSTM
 5. DistilBERT
-6. Hybrid Model
+6. Hybrid Model (DistilBERT + Linguistic Features)
 
-## Best Results
+## Best Model Results
 
-The DistilBERT model achieved the best test performance:
+DistilBERT achieved the best performance on the test dataset.
 
 | Metric | Score |
 |---|---:|
@@ -32,20 +42,28 @@ The DistilBERT model achieved the best test performance:
 | ROC-AUC | 99.98% |
 
 ## Technologies
+
 - Python
+- Pandas and NumPy
+- Scikit-learn
 - TensorFlow
 - PyTorch
-- Scikit-learn
+- Hugging Face Transformers
 - XGBoost
-- Transformers
-- Pandas
-- NumPy
 - Matplotlib
 
-## Repository Contents
-- `notebooks/` — project notebook
-- `results/` — evaluation results
-- `models/` — saved model files
+## Repository Structure
+
+- `fake-news-detection-project.ipynb` — main project notebook
+- `results/` — test results, predictions, and visualization graphs
+- `Fake_News_Detection_Final_Report.pdf` — final project report
+- `DATASET.md` — dataset description
+- `METHODOLOGY.md` — methodology
+- `RESULTS.md` — model evaluation
+- `LIMITATIONS.md` — limitations and future improvements
+- `RELATED_WORK.md` — related research
+- `requirements.txt` — Python dependencies
 
 ## Author
+
 Razak Rakhat
